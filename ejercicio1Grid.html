@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 1</title>
+    <style>
+        .u{
+            grid-area: a1;
+            background-color: fuchsia;
+        }
+        .d{
+            grid-area: a2;
+            background-color: fuchsia;
+        }
+        .t{
+            grid-area: a3;
+            background-color: fuchsia;
+        }
+        .c{
+            grid-area: a4;
+            background-color: fuchsia;
+        }
+        .ci{
+            grid-area: a5;
+            background-color: fuchsia;
+        }
+        .s{
+            grid-area: a6;
+            background-color: fuchsia;
+        }
+        .container{
+            display: grid;
+            grid-template-columns: 1fr 1fr 2fr;
+            grid-template-areas: 
+                "a1 a1 a2"
+                "a3 a4 a2"
+                "a3 a5 a6"
+            ;
+            gap: 10px;
+            width: 600px;
+            height: 300px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <div class="u">1</div>
+        <div class="d">2</div>
+        <div class="t">3</div>
+        <div class="c">4</div>
+        <div class="ci">5</div>
+        <div class="s">6</div>
+    </main>
+</body>
+</html>

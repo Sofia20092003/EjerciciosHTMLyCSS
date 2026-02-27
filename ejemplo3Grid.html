@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo 1</title>
+    <style>
+        .header{
+            grid-area: Header;
+            background-color: yellow;
+        }
+        .menu{
+            grid-area: Menu;
+            background-color: aquamarine;
+        }
+        .main{
+            grid-area: Main;
+            background-color: mediumpurple;
+        }
+        .footer{
+            grid-area: Footer;
+            background-color: mediumseagreen;
+        }
+        .container{
+            display: grid;
+            grid-template-columns: 3fr 1fr;
+            grid-template-rows: 2fr 2fr 2fr;
+            grid-template-areas: 
+                "Header Menu"
+                "Main Menu"
+                "Footer Menu"
+            ;
+            height: 300px;
+        }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <div class="header">Header</div>
+        <div class="menu">Menu</div>
+        <div class="main">Main</div>
+        <div class="footer">Footer</div>
+    </main>
+</body>
+</html>
